@@ -23,14 +23,9 @@ Database `servisku_database` terdiri dari tiga tabel utama yang terhubung menggu
 
 ## Tampilan Aplikasi (UI)
 
-### 1. Tab Pelanggan
-![UI Pelanggan](docs/1_UI_PELANGGAN.png)
-
-### 2. Tab Perangkat
-![UI Perangkat](docs/2_UI_PERANGKAT.png)
-
-### 3. Tab Riwayat Servis
-![UI Riwayat Servis](docs/3_UI_RIWAYAT.png)
+| 1. Tab Pelanggan | 2. Tab Perangkat | 3. Tab Riwayat Servis |
+| :---: | :---: | :---: |
+| <img src="docs/1_UI_PELANGGAN.jpg" width="250" /> | <img src="docs/2_UI_PERANGKAT.jpg" width="250" /> | <img src="docs/3_UI_RIWAYAT.jpg" width="250" /> |
 
 ## Bukti Database SQLite (Database Inspector)
 
